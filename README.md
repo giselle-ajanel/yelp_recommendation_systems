@@ -1,5 +1,7 @@
 # Yelp Recommendation Systems
 
+![Yelp_Recommendation_Systems thumbnail](assets/thumbnail.jpg)
+
 Scalable recommendation systems built on the Yelp dataset using Apache Spark and Python, covering locality sensitive hashing for similarity search, item-based collaborative filtering, model-based prediction with XGBoost, and a competition-entry hybrid system.
 
 ---
